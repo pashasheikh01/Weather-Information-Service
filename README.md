@@ -43,4 +43,11 @@ Compares weather conditions between two cities.
 
 <img width="1043" height="398" alt="Screenshot 2026-11-26 161712" src="https://github.com/user-attachments/assets/4b8e962d-e050-47a9-a0ca-fe3628640792" />
 
+## Video Demonstration
+
+https://github.com/user-attachments/assets/bee3ff3d-abfe-4230-b902-e24dd65b6c35
+
+This video demonstrates how users can retrieve, compare, and summarize weather information using the command-line application.
+
+
 JUnit tests used to verify the application's functionality.
